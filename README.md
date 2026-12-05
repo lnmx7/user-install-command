@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/user-install-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `User Apps` `User Install` `Integration Types` `Contexts` `Bot` `Code`
 
 ## 🚀 Setup
