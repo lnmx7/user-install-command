@@ -2,7 +2,7 @@
 
 > A /roll slash command that rolls a die, but it is set up as a user app: anyone can install it on their own account and use it in any server and in private chats even if the bot is not there. The base of any command that spreads fast between people.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/user-install-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/user-install-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `User Apps` `User Install` `Integration Types` `Contexts` `Bot` `Code`
@@ -35,6 +35,6 @@ See [`roll.js`](roll.js).
 أمر سلاش /roll يرمي نرد، لكنه مضبوط كتطبيق مستخدم: يقدر أي شخص يثبّته على حسابه ويستخدمه في أي سيرفر وفي المحادثات الخاصة حتى لو البوت مو موجود هناك. أساس أي أمر ينتشر بين الناس بسرعة.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/user-install-command/releases)
